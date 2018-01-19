@@ -1,0 +1,1 @@
+Hello and welcome, this repository I set up for my Database Concepts Project. For the project we had to create a Database hosted on site ground. We had to be able to modify the database from the web using php. I did my project on baseball teams and players. 
